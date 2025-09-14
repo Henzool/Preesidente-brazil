@@ -1,0 +1,15 @@
+this._s=this._s||{};(function(_){var window=this;
+try{
+_.rf(_.rq);
+}catch(e){_._DumpException(e)}
+try{
+_.Mjc=function(a){a.isAvailable()&&(_.ba.silk=_.ba.silk||{},_.ba.silk.s=_.ba.silk.s||{},_.ba.silk.s.sis={},_.ba.silk.s.sis.ca=a.CE.bind(a))};
+}catch(e){_._DumpException(e)}
+try{
+_.x("dt4g2b");
+var o3k=function(a){_.Zn.call(this,a.Ka)};_.F(o3k,_.Zn);o3k.nb=_.Zn.nb;o3k.Ga=_.Zn.Ga;o3k.prototype.isAvailable=function(){return!0};o3k.prototype.CE=function(a){var b=void 0===a?{}:a,c=b.N8;a=b.Iha;b=b.hEa;void 0!==c?_.yg({serviceName:"sis",methodName:"ca"}):_.yg({serviceName:"sis",methodName:"caar"});a:switch(b){case 0:b="https://accounts.google.com/ServiceLogin";break a;default:b="https://accounts.google.com/AccountChooser"}c=_.Oe(b,{hl:_.Uu(),"continue":c||_.Us().toString()});(0,_.Pe)(c,a)};
+_.ao(_.v0a,o3k);
+_.y();
+}catch(e){_._DumpException(e)}
+})(this._s);
+// Google Inc.
